@@ -7,7 +7,7 @@ It highlights the stakeholders addressed in the selected sprint, and the value t
 
 ### How can I install and use the plugin in my Jira project
 Make sure you have a Jira next-gen **Scrum** project.<br>
-Install the plugin from here https://marketplace.atlassian.com/apps/1223324/sprint-news-sprint-report-for-jira?hosting=cloud&tab=overview and access it on the project's backlog.
+Install the plugin using [this link](https://marketplace.atlassian.com/apps/1223324/sprint-news-sprint-report-for-jira?hosting=cloud&tab=overview&utm_source=github) and access it on the project's backlog.
 
 ### Can I change the main picture?
 Yes, the main picture is the first picture of the highest priority story in your sprint.
