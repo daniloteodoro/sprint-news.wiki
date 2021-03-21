@@ -21,4 +21,4 @@ Team name, city, sprint and Product Owner. Feel free to leave the rest blank, bu
 ### How roadmaps (epics) are chosen?
 SprintNews highlights epics that are connected to stories of the selected sprint. Epics can be created and associated inside the project's backlog, in Jira. Technically, epics are the "parent" of the stories.
 
-See also: [EULA](sprint-news-eula)
+See also: [EULA](End-user-license-agreement)
