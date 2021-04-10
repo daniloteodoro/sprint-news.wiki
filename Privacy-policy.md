@@ -14,7 +14,7 @@ It describes how we treat your information and data when you use any of our prod
 Our apps do not store user information, like names or e-mails.
 
 
-For the installation of the plugin inside Jira, we need to store the Jira instance information you used to install our plugin from. This can be used to check for license validity, for example.
+For the installation of the plugin inside Jira, we need to store the Jira instance information you used to install our plugin from. This can be used to check for license validity or bugs related to your specific instance, for example.
 
 ### Data collected on our websites
 
@@ -39,4 +39,4 @@ The collected information may be disclosed only if we are required to do so by l
 
 ### Amendments
 
-We may update this policy from time to time by posting a new version on this web site. This was last updated on 21 Mar 2021.
+We may update this policy from time to time by posting a new version on this web site. This was last updated on April 10th, 2021.
